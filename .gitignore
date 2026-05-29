@@ -1,0 +1,25 @@
+# Log report files
+
+reports/*.log
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Backup files
+
+*.bak
+
+# Vim swap files
+
+*.swp
+
+# VS Code settings
+
+.vscode/
+
+# Linux cache files
+
+.cache/
+
